@@ -1,7 +1,3 @@
-# Hey there! I'm Caio
-
-Full-Stack Developer.
-
 ### Skills
 ### 💻 Languages
 [![Languages](https://skillicons.dev/icons?i=py,js,ts,html,css)](https://skillicons.dev)
